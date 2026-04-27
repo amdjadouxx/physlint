@@ -1,0 +1,94 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# pytest cache and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Black
+.black
+
+# Ruff
+.ruff_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local PhysLint data
+.physlint/
+data/raw/
+outputs/
+scripts/__pycache__/
+
+# Temporary files
+*.tmp
+*.log
+*.lock
+temp/
+tmp/
+
+# Model artifacts
+*.npz
+*.pkl
+*.h5
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.webm
+
+# OS
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local
+
