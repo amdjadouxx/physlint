@@ -28,7 +28,7 @@ cycler==0.12.1
 fastapi==0.136.1
 filelock==3.29.0
 fonttools==4.62.1
-fsspec==2026.3.0
+fsspec==2026.4.0
 gradio_client==2.5.0
 h11==0.16.0
 hf-gradio==0.4.1
