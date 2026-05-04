@@ -6,7 +6,7 @@
 # Update: pip install --upgrade-strategy only-if-needed -r requirements-lock.txt
 
 # Core dependencies
-gradio==6.13.0
+gradio==6.14.0
 imageio==2.37.3
 imageio-ffmpeg==0.6.0
 matplotlib==3.10.9
